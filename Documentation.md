@@ -1,2 +1,2 @@
 # Libraries
-[[Gate Library Documentation|gate.lua]]
+[[gate.lua|Gate Library Documentation]]
