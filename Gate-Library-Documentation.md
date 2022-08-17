@@ -5,3 +5,5 @@ This is a page documenting all of the features included in gate.lua
 
 # Functions
 `dial(address: string, number or table)`: Dials the specified address. Accepts either individual arguments for each symbol in address, or table containing symbols.
+
+`isOpen()`: Returns `true` if `stargate.getGateStatus()` returns `open`, returns `false` otherwise.
