@@ -15,6 +15,6 @@ Gate to dial with can be specified using either a component proxy (Such as those
 
 This function is non-blocking and allows for multiple gates to dial in parallel.
 
-* `gate.setIrisClosed(proxy:table, closed:boolean)
+* `gate.setIrisClosed(proxy:table, closed:boolean)`
 
 Changes the iris state using a boolean. This function only accepts a gate component proxy, unlike `gate.dialAddress`.
